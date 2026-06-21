@@ -1,0 +1,21 @@
+@import url(./null-style.css);
+@import url(./header.css);
+
+
+
+
+
+
+
+
+
+
+body {
+    height: 10000px;
+}
+
+
+.wrapper {
+    margin: 0 auto;
+    max-width: 1400px;
+}
